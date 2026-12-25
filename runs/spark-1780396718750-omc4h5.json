@@ -1,0 +1,32 @@
+{
+  "id": "spark-1780396718750-omc4h5",
+  "status": "completed",
+  "pattern": "alternating",
+  "neurons": 256,
+  "ticks": 1000,
+  "loadHibernated": true,
+  "saveOnSuccess": true,
+  "command": [
+    "/opt/spark/venv/bin/python",
+    "/opt/spark/run.py",
+    "--neurons",
+    "64",
+    "--pattern",
+    "alternating",
+    "--ticks",
+    "1000",
+    "--load",
+    "/opt/spark/spark.hibernated.npz",
+    "--save",
+    "/opt/spark/spark.hibernated.npz",
+    "--auto-save"
+  ],
+  "logPath": "/opt/spark/runs/spark-1780396718750-omc4h5.log",
+  "startedAt": 1780396718750,
+  "pid": 848092,
+  "finishedAt": 1780396780911,
+  "summary": "📊 Finale Stats:\n   neurons: 256\n   age: 5000\n   alive: True\n   energy: 1.9942500000000003\n   connections: 32395\n   mean_prediction_error: 0.5\n   weight_stats: {'mean': 0.44295914231237876, 'std': 0.49791687510491284, 'max': 1.0, 'min': -0.35720953848217124}\n💾 Finaler Zustand wird gespeichert (age=5000, energy=1.994)\nSpark hibernated to /opt/spark/spark.hibernated.npz (age=5000, energy=1.994)",
+  "requestedNeurons": 64,
+  "finalAge": 5000,
+  "finalEnergy": 1.9942500000000003
+}

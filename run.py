@@ -91,7 +91,9 @@ def run_continuous(neurons=64, pattern_type="alternating", max_ticks=None,
     for key, value in stats.items():
         print(f"   {key}: {value}")
     
-    if save_path and not auto_saved:
+    if save_path:
+        if auto_saved:
+            print(f"\n💾 Finaler Zustand wird gespeichert (age={spark.age}, energy={spark.energy:.3f})")
         save_if_successful(spark, save_path)
     
     return spark

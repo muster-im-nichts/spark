@@ -1,0 +1,32 @@
+{
+  "id": "spark-1780395660385-y4apem",
+  "status": "completed",
+  "pattern": "alternating",
+  "neurons": 256,
+  "ticks": 1000,
+  "loadHibernated": true,
+  "saveOnSuccess": true,
+  "command": [
+    "/opt/spark/venv/bin/python",
+    "/opt/spark/run.py",
+    "--neurons",
+    "64",
+    "--pattern",
+    "alternating",
+    "--ticks",
+    "1000",
+    "--load",
+    "/opt/spark/spark.hibernated.npz",
+    "--save",
+    "/opt/spark/spark.hibernated.npz",
+    "--auto-save"
+  ],
+  "logPath": "/opt/spark/runs/spark-1780395660385-y4apem.log",
+  "startedAt": 1780395660385,
+  "pid": 824617,
+  "finishedAt": 1780395720908,
+  "summary": "📊 Finale Stats:\n   neurons: 256\n   age: 3000\n   alive: True\n   energy: 1.9942500000000003\n   connections: 32082\n   mean_prediction_error: 0.5\n   weight_stats: {'mean': 0.4377662863401562, 'std': 0.4973047444489388, 'max': 1.0, 'min': -0.35720953848217124}",
+  "requestedNeurons": 64,
+  "finalAge": 3000,
+  "finalEnergy": 1.9942500000000003
+}

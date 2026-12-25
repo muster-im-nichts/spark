@@ -1,0 +1,31 @@
+Spark awakened from /opt/spark/spark.hibernated.npz (age=1000, energy=1.999)
+🧬 Spark erwacht mit 256 Neuronen
+   Pattern: alternating
+   Max Ticks: 1000
+   Save: /opt/spark/spark.hibernated.npz
+   Auto-Save: aktiv
+
+[     0] ⚡ energy=1.996 err=0.500 arousal=0.469 spikes= 0
+
+💾 Erfolg erkannt bei age=1001, energy=1.996
+Spark hibernated to /opt/spark/spark.hibernated.npz (age=1001, energy=1.996)
+[   100] ⚡ energy=1.994 err=0.750 arousal=0.544 spikes=170
+[   200] ⚡ energy=1.994 err=0.750 arousal=0.544 spikes=170
+[   300] ⚡ energy=1.994 err=0.750 arousal=0.544 spikes=170
+[   400] ⚡ energy=1.994 err=0.750 arousal=0.544 spikes=170
+[   500] ⚡ energy=1.994 err=0.750 arousal=0.544 spikes=170
+[   600] ⚡ energy=1.994 err=0.750 arousal=0.544 spikes=170
+[   700] ⚡ energy=1.994 err=0.750 arousal=0.544 spikes=170
+[   800] ⚡ energy=1.994 err=0.750 arousal=0.544 spikes=170
+[   900] ⚡ energy=1.994 err=0.750 arousal=0.544 spikes=170
+
+✅ Max ticks erreicht (1000)
+
+📊 Finale Stats:
+   neurons: 256
+   age: 2000
+   alive: True
+   energy: 1.999
+   connections: 32082
+   mean_prediction_error: 0.4997497497497497
+   weight_stats: {'mean': 0.4377662863401562, 'std': 0.4973047444489388, 'max': 1.0, 'min': -0.35720953848217124}
